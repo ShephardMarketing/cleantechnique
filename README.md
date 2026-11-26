@@ -14,18 +14,18 @@ Four of these are blockers. Nothing else stops the site going live.
 | # | What | Where |
 | --- | --- | --- |
 | ~~1~~ | ~~Real phone number~~ — set to `(604) 499-8455` | `src/lib/site.ts` → `phone`, `phoneHref` |
-| ~~2~~ | ~~Real email~~ — set to `steph211w@hotmail.com` | `src/lib/site.ts` → `email` |
+| ~~2~~ | ~~Real email~~ — set to `hello.cleantechnique@gmail.com` | `src/lib/site.ts` → `email` |
 | 3 | **Real domain** — drives every canonical URL and the sitemap | `src/lib/site.ts` → `url` |
 | 4 | **Lead delivery** — set `RESEND_API_KEY` + `QUOTE_NOTIFY_EMAIL`, or `QUOTE_WEBHOOK_URL`, in Vercel | see `.env.example` |
 
-> **On the email**: `steph211w@hotmail.com` is where leads should *land*, so
+> **On the email**: `hello.cleantechnique@gmail.com` is where leads should *land*, so
 > that is the value for `QUOTE_NOTIFY_EMAIL`. It cannot be the *sending*
 > address — Resend only sends from a domain you have verified, so
 > `QUOTE_FROM_EMAIL` needs to be something like `quotes@<the real domain>` once
-> the domain exists. Setting the hotmail address as the sender will make every
+> the domain exists. Setting that address as the sender will make every
 > notification bounce.
 >
-> Worth raising with Stephanie separately: a hotmail address published on the
+> Worth raising with Stephanie separately: a gmail address published on the
 > site works, but an address on her own domain reads as more established to
 > anyone deciding whether to let her into their house.
 
