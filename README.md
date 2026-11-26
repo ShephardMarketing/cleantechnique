@@ -3,7 +3,7 @@
 Next.js 16 (App Router) + TypeScript + Tailwind. Built to deploy on Vercel.
 
 House cleaning and home organization for White Rock and South Surrey, BC.
-Owner-operated by Stephanie Wideski. $35–$40/hour.
+Owner-operated by Stephanie Wideski. $45–$60/hour.
 
 ---
 
