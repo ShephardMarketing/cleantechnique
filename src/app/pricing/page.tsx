@@ -43,7 +43,7 @@ export default function PricingPage() {
         <div className="max-w-2xl">
           <p className="eyebrow">Pricing</p>
           <h1 className="mt-3 text-[2.1rem] font-semibold leading-[1.1] tracking-tight sm:text-[2.6rem]">
-            {site.rate.regular} to ${site.rate.specialty} an hour, and you get the hours before you commit
+            ${site.rate.regular} to ${site.rate.specialty} an hour, and you get the hours before you commit
           </h1>
           <div className="prose-local mt-5">
             <p>
