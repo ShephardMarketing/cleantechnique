@@ -76,8 +76,7 @@ export const services: Service[] = [
       'Anyone who would rather spend Saturday at the beach than on the bathroom floor',
     ],
     typicalVisit: '3–5 hours for a three-bedroom home, less once the first visit has caught everything up',
-    priceNote:
-      'Billed at $37 an hour. Extras like laundry, windows, the fridge or the walls are flat fees on top of the hours — the full list is on the pricing page. Recurring clients get first choice of time slots and tend to need fewer hours after the first couple of visits.',
+    priceNote: `Billed at $${site.rate.regular} an hour. Extras like laundry, windows, the fridge or the walls are flat fees on top of the hours — the full list is on the pricing page. Recurring clients get first choice of time slots and tend to need fewer hours after the first couple of visits.`,
     icon: 'spray',
     image: '/images/before-after/kitchen-island-after.jpg',
     imageAlt: 'A kitchen island and sink left clear and wiped down at the end of a regular visit',
@@ -139,8 +138,7 @@ export const services: Service[] = [
       'Homes that have gone a while without help',
     ],
     typicalVisit: '6–9 hours for a three-bedroom home, often split across two days',
-    priceNote:
-      'Billed at $40 an hour. Stephanie walks the house or reviews your photos first and gives you an hour range before anyone starts, so there are no surprises.',
+    priceNote: `Billed at $${site.rate.deep} an hour. Stephanie walks the house or reviews your photos first and gives you an hour range before anyone starts, so there are no surprises.`,
     icon: 'sparkle',
     image: '/images/before-after/range-hood-after.jpg',
     imageAlt: 'A range hood with freshly degreased filters after a deep clean',
@@ -202,8 +200,7 @@ export const services: Service[] = [
       'Buyers who want the place done before the furniture lands',
     ],
     typicalVisit: '5–10 hours depending on size and what the last occupant left behind',
-    priceNote:
-      'Billed at $50 an hour. Send photos or the listing and Stephanie will give you an hour range. Book early in the month — possession dates cluster and the calendar fills.',
+    priceNote: `Billed at $${site.rate.specialty} an hour. Send photos or the listing and Stephanie will give you an hour range. Book early in the month — possession dates cluster and the calendar fills.`,
     icon: 'boxes',
     image: '/images/before-after/vanity-sink-after.jpg',
     imageAlt: 'A bathroom vanity and sink left spotless for a possession date',
@@ -258,8 +255,7 @@ export const services: Service[] = [
       'New babies, new roommates, or a kitchen that no longer fits the family',
     ],
     typicalVisit: '4–6 hours for a pantry or closet, a full day or two for a garage',
-    priceNote:
-      'Billed at $50 an hour. Bins and baskets are not included — Stephanie measures first and sends you a short shopping list, or picks them up for you at cost.',
+    priceNote: `Billed at $${site.rate.specialty} an hour. Bins and baskets are not included — Stephanie measures first and sends you a short shopping list, or picks them up for you at cost.`,
     icon: 'shelf',
     image: '/images/before-after/kitchen-island-after.jpg',
     imageAlt: 'A cleared kitchen counter after an organizing session',
@@ -311,8 +307,7 @@ export const services: Service[] = [
       'Flooring, painting or drywall work that spread further than planned',
     ],
     typicalVisit: '6–12 hours, and often two visits a few days apart so settling dust gets caught',
-    priceNote:
-      'Billed at $50 an hour. Heavy debris and anything needing a bin or a trades licence is not included. Stephanie will tell you before booking if your site needs that first.',
+    priceNote: `Billed at $${site.rate.specialty} an hour. Heavy debris and anything needing a bin or a trades licence is not included. Stephanie will tell you before booking if your site needs that first.`,
     icon: 'hardhat',
     image: '/images/before-after/tile-grout-after.jpg',
     imageAlt: 'White tile with the grout lines brought back to an even tone',
@@ -365,8 +360,7 @@ export const services: Service[] = [
       'Peak-season weekends with back-to-back bookings',
     ],
     typicalVisit: '2–4 hours per unit, scheduled inside your checkout-to-checkin window',
-    priceNote:
-      'Billed at $50 an hour. Regular hosts get a standing slot on the calendar, which is what makes same-day changeovers possible in July.',
+    priceNote: `Billed at $${site.rate.specialty} an hour. Regular hosts get a standing slot on the calendar, which is what makes same-day changeovers possible in July.`,
     icon: 'key',
     image: '/images/before-after/hex-floor-after.jpg',
     imageAlt: 'A tiled floor washed and buffed between guests',
@@ -428,8 +422,7 @@ export const services: Service[] = [
       'People who would rather hand over the whole inside of the house than manage a list',
     ],
     typicalVisit: 'Usually a half or full day a month, set against an agreed hour range',
-    priceNote:
-      'Billed at $50 an hour. You agree the hours for the month up front, and unused hours are not charged for. Flat-fee extras like laundry or the fridge can be folded in — see the pricing page.',
+    priceNote: `Billed at $${site.rate.specialty} an hour. You agree the hours for the month up front, and unused hours are not charged for. Flat-fee extras like laundry or the fridge can be folded in — see the pricing page.`,
     icon: 'concierge',
     image: '/images/before-after/vanity-sink-after.jpg',
     imageAlt: 'A bathroom vanity left clean and reset during a standing monthly visit',
