@@ -38,9 +38,9 @@ export const site = {
    * `min`/`max`/`range`/`rangePerHour` are derived, so every page, component
    * and schema block that already reads them keeps working untouched. */
   rate: {
-    regular: 37,   // recurring house cleaning
-    deep: 40,      // deep cleaning
-    specialty: 50, // move-out, post-renovation, organizing, turnovers, custom
+    regular: 45,   // recurring house cleaning
+    deep: 50,      // deep cleaning
+    specialty: 60, // move-out, post-renovation, organizing, turnovers, custom
     unit: 'hour',
     get min() {
       return this.regular;
