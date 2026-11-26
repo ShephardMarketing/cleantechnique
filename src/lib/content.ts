@@ -50,7 +50,7 @@ export const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'Can you do laundry, dishes or the windows?',
-    a: `Yes, all three, as flat-fee extras on top of the hours rather than squeezed into the clean. Laundry is ${addOnPrice('Laundry')} — a load put on and changed over, or left folded if you wash it before she arrives — and bed linens get changed as part of it. Windows and windowsills are ${addOnPrice('Windows')} and most homes want them every couple of months, not every visit. Dishes and a tidied sink can be added to any visit; ask when you book.`,
+    a: `Yes, all three, as flat-fee extras on top of the hours rather than squeezed into the clean. Laundry is $${addOnPrice('Laundry')} — a load put on and changed over, or left folded if you wash it before she arrives — and bed linens get changed as part of it. Windows and windowsills are $${addOnPrice('Windows')} and most homes want them every couple of months, not every visit. Dishes and a tidied sink can be added to any visit; ask when you book.`,
   },
   {
     q: 'What is not included?',
