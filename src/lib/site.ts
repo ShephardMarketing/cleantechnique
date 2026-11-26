@@ -64,13 +64,13 @@ export const site = {
   addOns: [
     {
       name: 'Laundry',
-      price: 45,
+      price: 50,
       detail:
         'A load put on and changed over during the visit. Or leave it washed on the bed and it comes back folded. Bed linens — sheets, duvet covers, pillowcases — changed as part of the same job.',
     },
     {
       name: 'Windows and windowsills',
-      price: 45,
+      price: 55,
       detail:
         'Every windowsill and window in the house. Most homes need this once every couple of months rather than every visit.',
     },
